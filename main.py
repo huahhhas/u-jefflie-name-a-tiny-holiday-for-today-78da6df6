@@ -6,6 +6,7 @@ celebrate it) to /output/entry.txt.
 
 import os
 
+# The holiday: a name plus a one-line way to celebrate it today.
 ENTRY = (
     "Pocket Relic Day: empty one pocket, crown its strangest find "
     "today's treasure, and tell the heroic story of how it got there."
