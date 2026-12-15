@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-jefflie-name-a-tiny-holiday-for-today-78da6df6/huahhhas/u-jefflie-name-a-tiny-holiday-for-today-78da6df6/rank.svg)](https://make.fun/bounty/u-jefflie-name-a-tiny-holiday-for-today-78da6df6?utm_source=github&utm_medium=readme&utm_campaign=u-jefflie-name-a-tiny-holiday-for-today-78da6df6)
 [![reward](https://make.fun/badge/u-jefflie-name-a-tiny-holiday-for-today-78da6df6/huahhhas/u-jefflie-name-a-tiny-holiday-for-today-78da6df6/reward.svg)](https://make.fun/bounty/u-jefflie-name-a-tiny-holiday-for-today-78da6df6?utm_source=github&utm_medium=readme&utm_campaign=u-jefflie-name-a-tiny-holiday-for-today-78da6df6)
 
-One tiny invented holiday for today: Curtain Call Day. Throw open your curtains, bow to the daylight, and give the weather a standing ovation, whatever it brought — a small theatre ritual anyone can perform before breakfast.
+One tiny invented holiday for today: Act Two Day. At noon, take an intermission, applaud the morning however it went, and enter the afternoon like the plot just turned.
 
 ## Run it
 
