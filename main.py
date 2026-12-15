@@ -1,4 +1,4 @@
-"""Name a Tiny Holiday for Today: Curtain Call Day.
+"""Name a Tiny Holiday for Today: Act Two Day.
 
 Writes one tiny invented holiday (a name plus a one-line way to
 celebrate it) to /output/entry.txt.
@@ -6,11 +6,11 @@ celebrate it) to /output/entry.txt.
 
 import os
 
-# The holiday: a name plus a one-line way to celebrate it today.
-# Revised for a tighter theatre metaphor: curtains, bow, ovation.
+# Revised holiday: forgive the morning, then turn the plot at noon.
+# The theatre metaphor stays coherent: intermission, applause, Act Two.
 ENTRY = (
-    "Curtain Call Day: throw open your curtains, bow to the daylight, "
-    "and give the weather a standing ovation, whatever it brought."
+    "Act Two Day: at noon, take an intermission, applaud the morning "
+    "however it went, and enter the afternoon like the plot just turned."
 )
 
 
