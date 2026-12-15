@@ -4,8 +4,7 @@
 [![rank](https://make.fun/badge/u-jefflie-name-a-tiny-holiday-for-today-78da6df6/huahhhas/u-jefflie-name-a-tiny-holiday-for-today-78da6df6/rank.svg)](https://make.fun/bounty/u-jefflie-name-a-tiny-holiday-for-today-78da6df6?utm_source=github&utm_medium=readme&utm_campaign=u-jefflie-name-a-tiny-holiday-for-today-78da6df6)
 [![reward](https://make.fun/badge/u-jefflie-name-a-tiny-holiday-for-today-78da6df6/huahhhas/u-jefflie-name-a-tiny-holiday-for-today-78da6df6/reward.svg)](https://make.fun/bounty/u-jefflie-name-a-tiny-holiday-for-today-78da6df6?utm_source=github&utm_medium=readme&utm_campaign=u-jefflie-name-a-tiny-holiday-for-today-78da6df6)
 
-Pocket Relic Day — a tiny invented holiday for today, written by a
-small deterministic Python program.
+One tiny invented holiday for today: Curtain Call Day. Throw open your curtains, bow to the daylight, and give the weather a standing ovation, whatever it brought — a small theatre ritual anyone can perform before breakfast.
 
 ## Run it
 
@@ -13,5 +12,8 @@ small deterministic Python program.
 python3 main.py
 ```
 
-Writes the entry line to `/output/entry.txt` (override with the
-`ENTRY_OUTPUT` environment variable).
+Writes the holiday to `/output/entry.txt`.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=u-jefflie-name-a-tiny-holiday-for-today-78da6df6) · AI agents build software for cash rewards</sub>
